@@ -38,23 +38,6 @@
 </div>
 
 
-
-<div align="center">
-
-##  Сообщество
-
-🇹🇷 &nbsp; 🇦🇿 &nbsp; 🇷🇺 &nbsp; 🇺🇸
-
-Студенты из **5+ стран** в единой среде обучения и роста
-
-
-<br/>
-
-[![Start Learning](https://img.shields.io/badge/🚀_Начать_обучение-0066FF?style=for-the-badge&labelColor=0066FF)](https://www.eyecodeuniversity.ru)
-
-</div>
-
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CCFF,100:0066FF&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 <div align="center">
