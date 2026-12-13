@@ -20,18 +20,6 @@
 
 <br/>
 
----
-
-<br/>
-
-**Digital University** &nbsp;·&nbsp; **Computer Science** &nbsp;·&nbsp; **5+ Countries** &nbsp;·&nbsp; **Zero → Developer**
-
-<sub>International, fully online &nbsp;/&nbsp; intensive programming training &nbsp;/&nbsp; students worldwide &nbsp;/&nbsp; IT career building</sub>
-
-<br/>
-
-
-
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=serkhanzohrabov&style=flat-square&color=000000&label=visitors)
