@@ -30,17 +30,7 @@
 
 <br/>
 
----
 
-<br/>
-
-### Stack
-
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=00A3FF) ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=00A3FF) ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00A3FF) ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=00A3FF) ![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=00A3FF) ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=00A3FF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=00A3FF) ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=00A3FF) ![AWS](https://img.shields.io/badge/AWS-000000?style=flat-square&logo=amazonwebservices&logoColor=00A3FF) ![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=00A3FF)
-
-<br/>
-
----
 
 <br/>
 
